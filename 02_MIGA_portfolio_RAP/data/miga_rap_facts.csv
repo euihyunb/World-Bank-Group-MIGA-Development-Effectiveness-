@@ -1,0 +1,21 @@
+metric,breakdown,period,value,n,source_report,source_location,note
+satisfactory_or_better_rate,Overall,FY13-18,0.69,,RAP 2024,Chapter 4,Portfolio-wide development outcome success rate
+satisfactory_or_better_rate,Overall,FY18-23,0.68,,RAP 2024,Chapter 4,Portfolio-wide development outcome success rate
+satisfactory_or_better_rate,IDA/Blend,FY13-18,0.74,,RAP 2024,Chapter 4,
+satisfactory_or_better_rate,IDA/Blend,FY18-23,0.50,,RAP 2024,Chapter 4,
+satisfactory_or_better_rate,Sub-Saharan Africa,FY13-18,0.72,,RAP 2024,Chapter 4,
+satisfactory_or_better_rate,Sub-Saharan Africa,FY18-23,0.50,,RAP 2024,Chapter 4,
+satisfactory_or_better_rate,Infrastructure,FY13-18,0.74,,RAP 2024,Chapter 4,
+satisfactory_or_better_rate,Infrastructure,FY18-23,0.63,,RAP 2024,Chapter 4,
+satisfactory_or_better_rate,FCS,FY13-18,0.78,,RAP 2024,Chapter 4,
+satisfactory_or_better_rate,FCS,FY18-23,0.75,,RAP 2024,Chapter 4,
+factor_frequency,Cost overruns/delays,FY-deep-dive,0.46,26,RAP 2024,Chapter 4,Share of 26 deep-dive projects where this factor was present
+factor_frequency,Project company quality,FY-deep-dive,0.31,26,RAP 2024,Chapter 4,Share of 26 deep-dive projects where this factor was present
+factor_frequency,Legal/regulatory risk,FY-deep-dive,0.27,26,RAP 2024,Chapter 4,Share of 26 deep-dive projects where this factor was present
+factor_direction_positive,Project company quality,FY-deep-dive,0.75,,RAP 2024,Chapter 4,Share of occurrences where factor had a positive effect on outcome
+factor_direction_negative,Cost overruns/delays,FY-deep-dive,0.66,,RAP 2024,Chapter 4,Share of occurrences where factor had a negative effect on outcome
+factor_direction_positive,Legal/regulatory risk,FY-deep-dive,0.85,,RAP 2024,Chapter 4,Share of occurrences where factor had a positive effect on outcome
+factor_direction_negative,Legal/regulatory risk,FY-deep-dive,0.15,,RAP 2024,Chapter 4,Share of occurrences where factor had a negative effect on outcome
+outcome_achievement_rate,Project-level,FY-deep-dive,0.81,58,RAP 2024,Chapter 4,Share of project-level outcomes achieved
+outcome_achievement_rate,Foreign-investment-level,FY-deep-dive,0.66,18,RAP 2024,Chapter 4,Share of FDI-level outcomes achieved
+self_evaluation_backlog_rate,Overall,FY21-23,0.45,19,RAP 2024,Chapter 4,Share of planned self-evaluations not yet submitted
