@@ -18,4 +18,7 @@ factor_direction_positive,Legal/regulatory risk,FY-deep-dive,0.85,,RAP 2024,Chap
 factor_direction_negative,Legal/regulatory risk,FY-deep-dive,0.15,,RAP 2024,Chapter 4,Share of occurrences where factor had a negative effect on outcome
 outcome_achievement_rate,Project-level,FY-deep-dive,0.81,58,RAP 2024,Chapter 4,Share of project-level outcomes achieved
 outcome_achievement_rate,Foreign-investment-level,FY-deep-dive,0.66,18,RAP 2024,Chapter 4,Share of FDI-level outcomes achieved
-self_evaluation_backlog_rate,Overall,FY21-23,0.45,19,RAP 2024,Chapter 4,Share of planned self-evaluations not yet submitted
+self_evaluation_backlog_rate,Overall,FY21-23,0.45,19,RAP 2024,Chapter 4,Share of planned self-evaluations not yet submitted (original approximate figure from RAP 2024 narrative)
+self_evaluations_submitted,Overall,FY22,0.684,19,RAP 2025 Concept Note,Footnote 8,"13 of 19 planned self-evaluations delivered; 10 of the 13 validated by IEG, 3 delivered June 2025 and still under validation"
+self_evaluations_submitted,Overall,FY23,0.533,15,RAP 2025 Concept Note,Footnote 8,"8 of 15 planned self-evaluations delivered; all but 1 validated by IEG, 1 delivered March 2025 and still under validation"
+self_evaluations_submitted,Overall,FY24,0.0,27,RAP 2025 Concept Note,Footnote 8,0 of 27 planned self-evaluations delivered
