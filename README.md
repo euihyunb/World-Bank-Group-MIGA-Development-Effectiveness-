@@ -30,11 +30,21 @@ monitoring/data issues. See its own README for full findings.
 Bank Group) chapters on MIGA to analyze guarantee portfolio performance
 trends, since individual MIGA project evaluations aren't public.
 
-### `03-completed-project-deepdive/` — Individual completed project review
-*Planned.* Qualitative review of individual completed project documentation
-(ICR/PPAR) to complement the portfolio-level statistics above with
-case-level detail.
+### `03_Completed_Project_Deepdive/` — Individual completed project review
 
+Reads actual ICR/PPAR documentation for three projects selected from
+Project 1's regression results, to see what the statistical patterns look
+like as documented, individual cases. Finds a Governance project matching
+the regression's weak-sector signal (Iraq, Highly Unsatisfactory, driven by
+overambitious design and an M&E breakdown), a Governance counterexample
+from an equally fragile country that succeeded through narrow, verifiable
+scope (Afghanistan, Satisfactory), and a PforR-vs-IPF comparison within the
+same sector that illustrates why PforR shows the strongest positive
+regression coefficient: tying disbursement to independently verified
+results builds in a verification discipline that traditional input-based
+financing has to construct separately, at real cost and without guaranteed
+benefit (Ethiopia PforR, Satisfactory vs. Cameroon IPF, Unsatisfactory).
+See its own README for full findings.
 ## Tools
 Python (pandas, statsmodels, scikit-learn, matplotlib/seaborn), Jupyter
 notebooks
