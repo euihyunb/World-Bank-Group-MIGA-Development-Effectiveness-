@@ -1,11 +1,11 @@
 # World Bank Group Development Effectiveness: A Portfolio Analysis
 
-Three independent projects exploring how development effectiveness is
+Four independent projects exploring how development effectiveness is
 measured and evaluated across the World Bank Group, built to demonstrate
 quantitative and qualitative evaluation methods, from portfolio-wide
 statistics down to individual project cases.
 
-## Why three projects
+## Why Four projects
 
 Project-level evaluation data for MIGA specifically isn't public (individual
 Project Evaluation Reports contain proprietary commercial information). This
@@ -19,7 +19,7 @@ available.
 ## Folder structure
 ```wbg-development-effectiveness/
 ├── README.md
-├── 01-wb-project-ratings/
+├── 01_WB_project_ratings/
 │ ├── data/
 │ │ ├── IEG_ICRR-PPAR_Ratings_2026-06-24_Data_.csv
 │ │ └── cleaned_ratings.csv
@@ -28,19 +28,28 @@ available.
 │ │ ├── 02_rating_analysis.ipynb
 │ │ └── 03_lesson_text_mining.ipynb
 │ └── README.md
-├── 02-miga-portfolio-rap/
+├── 02_MIGA_portfolio_RAP/
 │ ├── data/
 │ │ └── miga_rap_facts.csv
 │ ├── notebooks/
 │ │ └── 01_portfolio_trends.ipynb
 │ └── README.md
-└── 03-completed-project-deepdive/
-├── data/
-├── notebooks/
-└── README.md 
+├──03_Completed_Project_Deepdive/
+│ ├── data/
+│ ├── notebooks/
+│ │ └── 01_case_reviews.ipynb
+│ └── README.md 
+├──04_WBG_Scorecard_Dashboard/
+│ ├── data/
+│ │ └──CSC_RES_ELC_ACCS.xlsx
+│ │ └──CSC_RES_GEN_EQU_BENE.xlsx
+│ │ └──CSC_RES_PRIV_CAP_MOBL.xlsx
+│ ├── notebooks/
+│ │ └── 01_scorecard_analysis.ipynb
+│ └── README.md 
 ```
 
-## Project 1: `01-wb-project-ratings/` — World Bank raw project-level data
+## Project 1: `01_WB_project_ratings/` — World Bank raw project-level data
 
 Uses IEG's public World Bank Project Performance Ratings dataset (13,653
 projects, 1974–2024, CC BY 4.0) to explore what predicts project outcomes
@@ -72,7 +81,7 @@ and what qualitative lessons reveal.
   center on policy process and political economy, while Social Protection &
   Jobs and Education center on concrete, measurable deliverables.
 
-## Project 2: `02-miga-portfolio-rap/` — MIGA portfolio-level analysis
+## Project 2: `02_MIGA_portfolio_RAP/` — MIGA portfolio-level analysis
 
 Since no project-level MIGA dataset is public, this project manually
 transcribes and analyzes figures published in IEG's RAP reports.
