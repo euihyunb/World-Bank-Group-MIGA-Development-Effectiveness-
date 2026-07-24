@@ -91,16 +91,25 @@ transcribes and analyzes figures published in IEG's RAP reports.
   lag relative to IEG's 100% requirement rather than a clean collapse, since
   each cohort had different amounts of time to mature.
 
-## Project 3: `03-completed-project-deepdive/` — Individual completed project review
+## Project 3: `03_Completed_Project_Deepdive/` — Individual completed project review
 
-*In progress.* Qualitative review of individual completed World Bank project
-documentation (ICR/PPAR) to complement the portfolio-level statistics above
-with case-level detail, the kind of close reading a MIGA Evaluation Analyst
-role would apply to individual Project Evaluation Reports.
+- Reads actual ICR/PPAR documentation for three projects selected from
+Project 1's regression results, to see what the statistical patterns look
+like as documented, individual cases. Finds a Governance project matching
+the regression's weak-sector signal (Iraq, Highly Unsatisfactory, driven by
+overambitious design and an M&E breakdown), a Governance counterexample
+from an equally fragile country that succeeded through narrow, verifiable
+scope (Afghanistan, Satisfactory), and a PforR-vs-IPF comparison within the
+same sector that illustrates why PforR shows the strongest positive
+regression coefficient: tying disbursement to independently verified
+results builds in a verification discipline that traditional input-based
+financing has to construct separately, at real cost and without guaranteed
+benefit (Ethiopia PforR, Satisfactory vs. Cameroon IPF, Unsatisfactory).
+See its own README for full findings.
 
 ## Project 4: `04_WBG_Scorecard_Dashboard/` — WBG Scorecard FY24 institutional comparison
 
-Uses data downloaded directly from the official WBG Scorecard portal to
+- Uses data downloaded directly from the official WBG Scorecard portal to
 analyze MIGA's FY24 performance against electricity access, gender
 equality, and private capital mobilization targets, benchmarked against WB
 and IFC on the same indicators. Finds MIGA leading the Group on electricity
