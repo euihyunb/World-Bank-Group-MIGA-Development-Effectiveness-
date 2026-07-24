@@ -1,103 +1,70 @@
-# World Bank Group Development Effectiveness: A Portfolio Analysis
+# World Bank Project Ratings Analysis
 
-Three independent projects exploring how development effectiveness is
-measured and evaluated across the World Bank Group, built to demonstrate
-quantitative and qualitative evaluation methods, from portfolio-wide
-statistics down to individual project cases.
+Analyzes IEG's public World Bank project performance ratings dataset (13,653
+projects, 1974–2024) to understand what factors are associated with project
+outcome ratings.
 
-## Why three projects
+## Data
+IEG World Bank Project Performance Ratings (Public, CC BY 4.0)
+Source: https://ieg.worldbankgroup.org/ieg-data-world-bank-project-ratings-and-lessons
 
-Project-level evaluation data for MIGA specifically isn't public (individual
-Project Evaluation Reports contain proprietary commercial information). This
-collection works outward from what is public: raw project-level data from
-the World Bank's own IEG ratings dataset, aggregated portfolio statistics
-from MIGA's published RAP chapters, and individual completed project
-documentation. Together they approximate the kind of evaluation work a MIGA
-Evaluation Analyst role would face, using the closest public equivalents
-available.
+## Notebooks
+- `01_data_exploration.ipynb` — data structure, rating scales, trends, and
+  cross-tabs by FCS status and sector
+- `02_rating_analysis.ipynb` — ordinal logistic regression of outcome ratings
+- `03_lesson_text_mining.ipynb` — text analysis of qualitative lessons learned
 
-## Folder structure
-```wbg-development-effectiveness/
-├── README.md
-├── 01-wb-project-ratings/
-│ ├── data/
-│ │ ├── IEG_ICRR-PPAR_Ratings_2026-06-24_Data_.csv
-│ │ └── cleaned_ratings.csv
-│ ├── notebooks/
-│ │ ├── 01_data_exploration.ipynb
-│ │ ├── 02_rating_analysis.ipynb
-│ │ └── 03_lesson_text_mining.ipynb
-│ └── README.md
-├── 02-miga-portfolio-rap/
-│ ├── data/
-│ │ └── miga_rap_facts.csv
-│ ├── notebooks/
-│ │ └── 01_portfolio_trends.ipynb
-│ └── README.md
-└── 03-completed-project-deepdive/
-├── data/
-├── notebooks/
-└── README.md 
-```
+## Key findings
 
-## Project 1: `01-wb-project-ratings/` — World Bank raw project-level data
+### `01_data_exploration.ipynb` — Exploratory analysis
+- Portfolio-wide satisfactory-or-better rate: 75.3%, consistently above that
+  line since 2009
+- FCS countries underperform non-FCS by ~7 points
+- Sector effects are larger (26-point spread) and only partly explained by
+  FCS concentration
 
-Uses IEG's public World Bank Project Performance Ratings dataset (13,653
-projects, 1974–2024, CC BY 4.0) to explore what predicts project outcomes
-and what qualitative lessons reveal.
-
-- **`01_data_exploration.ipynb`**: Loads and inspects the dataset, decodes
-  the six-point and four-point IEG rating scales, checks missing data
-  patterns, and analyzes trends over time and by FCS status and sector.
-  Finds a portfolio-wide satisfactory-or-better rate of 75.3%, consistently
-  above that line since 2009, with FCS countries underperforming non-FCS by
-  about 7 points and sector effects spanning a 26-point range.
-- **`02_rating_analysis.ipynb`**: Fits an ordinal logistic regression of
-  outcome ratings on FCS status, sector, region, lending instrument, and
-  approval year. Required resolving data quality issues first: some Global
+### `02_rating_analysis.ipynb` — Regression analysis
+- An ordinal logistic regression confirms FCS status, sector, region, and
+  lending instrument each independently predict outcome ratings, controlling
+  for the others
+- Governance (-0.60) and Macroeconomics, Trade and Investment (-0.70) are the
+  weakest-performing sectors after controlling for region and other factors
+- All regions underperform East Asia and Pacific, with Western and Central
+  Africa (-0.70) and Eastern and Southern Africa (-0.67) furthest behind;
+  this pattern was masked in an earlier model run by inflated standard
+  errors from unmerged duplicate category labels
+- Program-for-Results (PforR) lending shows the strongest positive
+  association with outcome ratings (+1.08) of any variable in the model
+- Several categories required data cleaning before modeling: some Global
   Practice labels were mistagged duplicates of larger categories (verified
-  against the World Bank's official 14 Global Practice list) and the MENA
+  against the World Bank's official 14 Global Practice list), and the MENA
   region required merging two naming conventions following a real World
   Bank regional reclassification (confirmed via news reporting and country
-  composition). After cleaning, the model shows Governance and
-  Macroeconomics/Trade as the weakest sectors, every region underperforming
-  East Asia and Pacific, and Program-for-Results lending as the strongest
-  positive predictor in the model.
-- **`03_lesson_text_mining.ipynb`**: Mines the qualitative `Lesson` field
-  (IEG's condensed selection of lessons from each project's Implementation
-  Completion Report) for recurring themes. Finds that low M&E Quality
-  ratings are significantly more likely to co-occur with lessons explicitly
-  mentioning monitoring or data issues (49% vs. 41%, p<0.001), and that
-  lesson vocabulary differs sharply by sector: Governance and Macro/Trade
-  center on policy process and political economy, while Social Protection &
-  Jobs and Education center on concrete, measurable deliverables.
+  composition)
 
-## Project 2: `02-miga-portfolio-rap/` — MIGA portfolio-level analysis
+### `03_lesson_text_mining.ipynb` — Text mining (lessons learned)
 
-Since no project-level MIGA dataset is public, this project manually
-transcribes and analyzes figures published in IEG's RAP reports.
+*About the Lesson field:* lessons come from IEG's validation of each
+project's Implementation Completion Report (ICR). Project teams write
+lessons into the ICR; IEG then selects, condenses, and edits a subset into
+the final record analyzed here. The text reflects what IEG judged most
+salient, not every lesson a team originally recorded.
 
-- **`01_portfolio_trends.ipynb`**: Analyzes MIGA guarantee portfolio
-  performance using data hand-extracted from IEG's RAP 2024 chapter and RAP
-  2025 Concept Note (with source locations recorded for every figure). Finds
-  that a roughly flat overall satisfactory-or-better rate (69% to 68%,
-  FY13-18 to FY18-23) masks sharp underlying declines in IDA/Blend and
-  Sub-Saharan Africa (both falling from the mid-70s to 50%). A 26-project
-  deep dive identifies cost overruns/delays as the most common
-  performance-hurting factor and legal/regulatory risk as usually a positive
-  factor, consistent with MIGA's core role as a political risk insurer.
-  Also examines MIGA's self-evaluation submission rates (68% for FY22, 53%
-  for FY23, 0% for FY24), concluding this reflects a persistent completion
-  lag relative to IEG's 100% requirement rather than a clean collapse, since
-  each cohort had different amounts of time to mature.
-
-## Project 3: `03-completed-project-deepdive/` — Individual completed project review
-
-*In progress.* Qualitative review of individual completed World Bank project
-documentation (ICR/PPAR) to complement the portfolio-level statistics above
-with case-level detail, the kind of close reading a MIGA Evaluation Analyst
-role would apply to individual Project Evaluation Reports.
-
-## Tools
-Python (pandas, statsmodels, scikit-learn, matplotlib/seaborn), Jupyter
-notebooks
+- Recurring themes across 10,867 usable lessons center on project
+  implementation and design, technical assistance, and capacity building
+- Projects with low M&E Quality ratings are significantly more likely to
+  have lessons explicitly mentioning monitoring or data issues (49% for
+  Negligible vs. 41% for Substantial ratings, chi-square p<0.001), showing
+  that quantitative ratings and qualitative lesson text capture related but
+  distinct information
+- Satisfactory and unsatisfactory projects largely share the same
+  vocabulary, but policy conditionality themes ("prior actions", "political
+  economy") appear somewhat more often in lessons from underperforming
+  projects
+- Lesson vocabulary differs sharply by sector: Governance and
+  Macroeconomics/Trade and Investment lessons focus on policy process and
+  political economy, while Social Protection & Jobs and Education lessons
+  focus on concrete, measurable deliverables (cash transfers, learning
+  outcomes). This qualitative divide mirrors the sectors' diverging
+  regression outcomes, suggesting institutional reform work may be
+  inherently harder to design and evaluate than service-delivery programs
