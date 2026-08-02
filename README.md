@@ -5,6 +5,15 @@ measured and evaluated across the World Bank Group, built to demonstrate
 quantitative and qualitative evaluation methods, from portfolio-wide
 statistics down to individual project cases.
 
+## Related Work
+
+This portfolio's Corporate Scorecard analysis (Project 4 below) is
+paired with a companion project,
+[WBG_Corporate_Scorecard_PowerBI](https://github.com/euihyunb/WBG_Corporate_Scorecard_PowerBI):
+an interactive Power BI dashboard built on live World Bank Data360 API
+data, extending the same institutional benchmarking to country-level
+context and gender-equity indicators.
+
 ## Why Four projects
 
 Project-level evaluation data for MIGA specifically isn't public (individual
@@ -128,6 +137,12 @@ finds that private capital mobilized has no reported results for any WBG
 institution yet, reflecting a shared reporting cycle rather than a MIGA
 shortfall. See its own README for full findings.
 
+This notebook uses data manually downloaded from the Scorecard
+  portal as a static snapshot. A companion project,
+  [WBG_Corporate_Scorecard_PowerBI](https://github.com/euihyunb/WBG_Corporate_Scorecard_PowerBI),
+  builds a live data pipeline against the underlying Data360 API and
+  presents the same benchmarking as an interactive Power BI
+  dashboard, extended with country-level and gender-equity views.
 ## Tools
 Python (pandas, statsmodels, scikit-learn, matplotlib/seaborn), Jupyter
 notebooks
